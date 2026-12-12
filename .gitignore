@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+uploads/
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+tempCodeRunnerFile.py
+.DS_Store
