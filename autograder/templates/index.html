@@ -23,7 +23,7 @@
 <div class="upload"><h3>Student answer</h3><p>Answer to be evaluated</p><label class="drop" for="studentImage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><strong>Choose or drop a file</strong><small>PNG, JPG, JPEG or PDF</small><input class="sr" id="studentImage" name="studentImage" type="file" accept=".png,.jpg,.jpeg,.pdf" required></label><div class="file" id="studentFileName" aria-live="polite">No file selected</div></div>
 </div>
 <div class="actions"><button class="primary" id="submit" type="submit">Evaluate answers →</button><button type="reset" id="reset">Reset</button><span id="loading" role="status" hidden><span class="spinner"></span>Analyzing documents…</span></div>
-<p class="hint" style="margin-top:14px">Current PDF processing evaluates the first page only. Printed text works best; handwriting recognition may be inaccurate.</p>
+<p class="hint" style="margin-top:14px">PDFs: up to 10 pages each; combined upload limit 20 MB. Printed text works best; handwriting recognition may be inaccurate.</p>
 <div id="error" class="status" role="alert" hidden></div>
 </form></section>
 <section class="panel" id="results" hidden aria-live="polite"><div class="eyebrow">Evaluation complete</div><h2>Comparison results</h2><div class="score"><div class="ring" id="ring"><div><strong id="score"></strong><small>Similarity</small></div></div><div><h2>Semantic similarity</h2><p>Measures text similarity, not final marks or factual correctness.</p><p class="hint">Review extracted text before interpreting the result.</p></div></div><div class="grid"><div><h2>Reference text</h2><pre id="teacher"></pre></div><div><h2>Student text</h2><pre id="student"></pre></div></div></section>
