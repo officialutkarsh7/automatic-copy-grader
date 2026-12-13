@@ -9,6 +9,19 @@ A Flask application for comparing reference answers and student submissions usin
 - Cached all-MiniLM-L6-v2 sentence transformer and bidirectional chunk-level cosine similarity.
 - Isolated temporary upload directories with automatic cleanup.
 
+## Application screenshots
+
+### Homepage
+![Homepage](docs/screenshots/homepage.webp)
+
+### Evaluation dashboard
+![Dashboard](docs/screenshots/dashboard.webp)
+
+### Comparison results
+![Results](docs/screenshots/results.webp)
+
+Example: unrelated printed answers returned 4.5% semantic similarity in a local test.
+
 ## Architecture
 ```mermaid
 flowchart LR
